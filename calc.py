@@ -5,7 +5,7 @@ and selected math functions/constants (sin, cos, tan, sqrt, log, exp, pi, e, etc
 """
 
 import math
-import operator
+import operato
 import ast
 
 # Allowed binary operators
